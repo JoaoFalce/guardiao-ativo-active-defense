@@ -1,3 +1,5 @@
+#!/bin/bash
+
 ACAO="$1"
 IP="$2"
 JAIL="$3"
