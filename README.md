@@ -27,7 +27,7 @@ O sistema monitora tentativas de intrusão, aplica regras rígidas de banimento 
               ▼
 ┌───────────────────────────┐     (Gera Regra)     ┌────────────────────────────┐
 │   Fail2Ban (Detector)     ├─────────────────────>│ UFW/IPTables (Firewall)    │
-└─────────────┬─────────────┘                      │ Bloqueio dinâmico por 24h  │
+└─────────────┬─────────────┘                      │ Bloqueio dinâmico por 2h  │
               │                                    └────────────────────────────┘
               │ (Dispara script sob evento)
               ▼
